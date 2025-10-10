@@ -54,7 +54,7 @@ public class VentanaPrincipal extends javax.swing.JFrame {
 
         jLabel3.setText("Correo");
 
-        checkbox1.setFont(new java.awt.Font("Segoe UI Symbol", 1, 12)); // NOI18N
+        checkbox1.setFont(new java.awt.Font("Segoe UI Symbol", 0, 12)); // NOI18N
         checkbox1.setLabel("Opcion 4");
 
         checkbox2.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
@@ -125,7 +125,7 @@ public class VentanaPrincipal extends javax.swing.JFrame {
                                 .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, 153, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGap(37, 37, 37)
                                 .addComponent(jSlider1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                        .addContainerGap(46, Short.MAX_VALUE))
+                        .addContainerGap(49, Short.MAX_VALUE))
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
                         .addComponent(jLabel3)
                         .addGap(27, 27, 27)
