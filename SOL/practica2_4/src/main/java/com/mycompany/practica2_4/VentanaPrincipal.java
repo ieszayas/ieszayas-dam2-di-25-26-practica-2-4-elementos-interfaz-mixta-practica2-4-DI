@@ -7,7 +7,8 @@ package com.mycompany.practica2_4;
 import javax.swing.ButtonGroup;
 
 import java.util.regex.Pattern;
-
+import com.formdev.flatlaf.FlatLightLaf;
+import javax.swing.UIManager;
 /**
  *
  * @author DAM2-PC15
@@ -22,6 +23,7 @@ public class VentanaPrincipal extends javax.swing.JFrame {
     public VentanaPrincipal() {
         
         initComponents();
+          // Poner look and feel (si no lo hiciste antes)
 
 // Asegúrate de que el slider va de 0 a 100
 jSlider2.setMinimum(0);
