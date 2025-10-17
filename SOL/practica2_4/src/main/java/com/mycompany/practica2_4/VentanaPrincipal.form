@@ -178,7 +178,6 @@
                       <EmptySpace min="-2" pref="81" max="-2" attributes="0"/>
                   </Group>
               </Group>
-              <EmptySpace type="unrelated" max="-2" attributes="0"/>
               <Component id="jPanel1" max="32767" attributes="0"/>
           </Group>
       </Group>
@@ -199,6 +198,9 @@
       <Events>
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jPasswordField1ActionPerformed"/>
       </Events>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_InitCodePre" type="java.lang.String" value="jPasswordField1.putClientProperty(&quot;JPasswordField.showRevealButton&quot;,true);"/>
+      </AuxValues>
     </Component>
     <Component class="javax.swing.JLabel" name="jLabel2">
       <Properties>
@@ -288,6 +290,9 @@
       <Events>
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="redondoActionPerformed"/>
       </Events>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_InitCodePost" type="java.lang.String" value="// Hacer que el bot&#xf3;n sea visualmente redondo&#xa;// Aplicar estilo de esquinas redondeadas suaves (no c&#xed;rculo)&#xa;redondo.putClientProperty(&quot;JButton.buttonType&quot;, &quot;roundRect&quot;);&#xa;&#xa;// Establecer tama&#xf1;o opcional (aj&#xfa;stalo como prefieras)&#xa;redondo.setPreferredSize(new java.awt.Dimension(100, 40));"/>
+      </AuxValues>
     </Component>
     <Component class="javax.swing.JSlider" name="jSlider2">
       <Properties>
@@ -355,7 +360,6 @@
                                       <Component id="jComboBox2" min="-2" pref="80" max="-2" attributes="0"/>
                                       <Component id="jSpinner2" min="-2" pref="86" max="-2" attributes="0"/>
                                   </Group>
-                                  <EmptySpace max="32767" attributes="0"/>
                               </Group>
                               <Group type="102" alignment="1" attributes="0">
                                   <EmptySpace pref="10" max="32767" attributes="0"/>
@@ -546,6 +550,9 @@
           <Events>
             <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="redondo2ActionPerformed"/>
           </Events>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_InitCodePost" type="java.lang.String" value="redondo2.putClientProperty(&quot;JButton.buttonType&quot;, &quot;roundRect&quot;);&#xa;&#xa;// Establecer tama&#xf1;o opcional (aj&#xfa;stalo como prefieras)&#xa;redondo2.setPreferredSize(new java.awt.Dimension(100, 40));"/>
+          </AuxValues>
         </Component>
         <Component class="javax.swing.JButton" name="ayuda2">
           <Properties>

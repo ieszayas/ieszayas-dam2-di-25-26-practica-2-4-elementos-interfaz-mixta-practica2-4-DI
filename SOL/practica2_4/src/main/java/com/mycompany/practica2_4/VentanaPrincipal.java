@@ -20,10 +20,19 @@ public class VentanaPrincipal extends javax.swing.JFrame {
     /**
      * Creates new form VentanaPrincipal
      */
+    
     public VentanaPrincipal() {
-        
+        try {
+    UIManager.setLookAndFeel(new FlatLightLaf());
+} catch (Exception ex) {
+    System.err.println("Failed to initialize LaF");
+}
         initComponents();
-          // Poner look and feel (si no lo hiciste antes)
+
+    // Botón de ayuda con ícono
+    ayuda.putClientProperty("JButton.buttonType", "help");
+      ayuda2.putClientProperty("JButton.buttonType", "help");
+  
 
 // Asegúrate de que el slider va de 0 a 100
 jSlider2.setMinimum(0);
@@ -267,6 +276,7 @@ jSlider2.addChangeListener(e -> {
             }
         });
 
+        jPasswordField1.putClientProperty("JPasswordField.showRevealButton",true);
         jPasswordField1.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jPasswordField1ActionPerformed(evt);
@@ -313,6 +323,12 @@ jSlider2.addChangeListener(e -> {
         });
 
         redondo.setText("Redondo");
+        // Hacer que el botón sea visualmente redondo
+        // Aplicar estilo de esquinas redondeadas suaves (no círculo)
+        redondo.putClientProperty("JButton.buttonType", "roundRect");
+
+        // Establecer tamaño opcional (ajústalo como prefieras)
+        redondo.setPreferredSize(new java.awt.Dimension(100, 40));
         redondo.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 redondoActionPerformed(evt);
@@ -357,6 +373,10 @@ jSlider2.addChangeListener(e -> {
         aceptar2.setText("Aceptar");
 
         redondo2.setText("Redondo");
+        redondo2.putClientProperty("JButton.buttonType", "roundRect");
+
+        // Establecer tamaño opcional (ajústalo como prefieras)
+        redondo2.setPreferredSize(new java.awt.Dimension(100, 40));
         redondo2.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 redondo2ActionPerformed(evt);
@@ -434,8 +454,7 @@ jSlider2.addChangeListener(e -> {
                                 .addGap(30, 30, 30)
                                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
                                     .addComponent(jComboBox2, javax.swing.GroupLayout.PREFERRED_SIZE, 80, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(jSpinner2, javax.swing.GroupLayout.PREFERRED_SIZE, 86, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                                    .addComponent(jSpinner2, javax.swing.GroupLayout.PREFERRED_SIZE, 86, javax.swing.GroupLayout.PREFERRED_SIZE)))
                             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 10, Short.MAX_VALUE)
                                 .addComponent(jTextField4, javax.swing.GroupLayout.PREFERRED_SIZE, 153, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -649,7 +668,6 @@ jSlider2.addChangeListener(e -> {
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(jComboBox1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(81, 81, 81)))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
